@@ -1,6 +1,6 @@
 PRIVACY POLICY — SIMPLE PROTEIN TRACKER
 
-Last updated: December 5, 2026 (App Tracking Transparency on iPhone)
+Last updated: December 7, 2026
 
 This privacy policy applies to the Android and iPhone (iOS) app "Simple Protein Tracker", called "the App" below. On Android: Google Play listing "Simple Protein Tracker", French listing "Suivi Simple des Protéines", package name com.appkickstarter.proteintracker. On iPhone (iOS): App Store listing "Simple Protein Tracker: Log", bundle ID com.appkickstarter.proteintracker.
 
@@ -11,7 +11,7 @@ Contact: hey@appkickstarter.com
 
 1. SUMMARY
 
-- What you log (protein intake, foods, goals) stays on your phone. It is never sent to us or to anyone else. When you scan a barcode or search a food, only that barcode or search text is sent to Open Food Facts to look the product up (section 3 g).
+- What you log (protein intake, foods, goals) stays on your phone. It is never sent to us or to anyone else. The only exception is the anonymous usage statistics of section 3 d): they include the kind of goal you pick when the App calculates your daily goal (lose fat, build muscle, stay active or general health), the number of meals a day you choose and whether you reached your goal, never your weight, a food, an amount or your goal in grams. When you scan a barcode or search a food, only that barcode or search text is sent to Open Food Facts to look the product up (section 3 g).
 - There is no account.
 - The free version shows ads from Google AdMob, and Premium purchases go through Google Play (Android) or the App Store (iPhone) and RevenueCat (section 3).
 - Crash reports and anonymous usage statistics are on by default; you can turn them off at any time in Settings > What is sent (section 3 d and e).
@@ -24,6 +24,8 @@ The following data is stored on your phone only. We cannot access it:
 - Your protein entries and foods, with their dates and amounts
 - Your daily goal, settings, theme and history
 - The data shown in the App's home screen widgets
+
+The only exception is the anonymous usage statistics of section 3 d): they include the kind of goal you pick when the App calculates your daily goal (lose fat, build muscle, stay active or general health), the number of meals a day you choose and whether you reached your goal, never your weight, a food, an amount or your goal in grams.
 
 Deleting the App deletes all of this data.
 
@@ -40,7 +42,7 @@ c) Ratings
 If you choose to rate the App, the rating window is shown by Google Play (Android) or by Apple (iPhone); we do not receive your rating through the App.
 
 d) Usage statistics — anonymous, on by default, you can turn them off
-Usage statistics are on by default, without a question at launch: you can turn them off at any time in Settings > What is sent. Unless you turn them off, the App sends to PostHog (PostHog Inc., EU cloud, servers in the European Union): the steps you go through (for example the welcome pages seen, the Premium screen viewed or closed and the plan chosen, "entry added" with the way it was added: form, preset or quick action — never a food name, an amount or your goal), when the App is opened or put in the background, a random identifier created on your phone (replaced after 13 months at most), the App version, your phone model and operating system, language and time zone, the type of network (Wi-Fi or mobile, and the carrier name). PostHog also works out your country from your internet address when the statistics arrive; only the country is kept, not the address, region or city. There is no account, no profile and no screen recording. Purpose: understanding which features and screens help, to improve the App. Retention: up to 1 year.
+Usage statistics are on by default, without a question at launch: you can turn them off at any time in Settings > What is sent. Unless you turn them off, the App sends to PostHog (PostHog Inc., EU cloud, servers in the European Union): the steps you go through (for example the welcome pages seen, the Premium screen viewed or closed and the plan chosen, "entry added" with the way it was added (for example form, preset, scan, food search, Siri or the Quick Settings tile) and the meal chosen (breakfast, lunch…); the kind of goal you pick when the App calculates your daily goal from your weight (lose fat, build muscle, stay active or general health) and where the calculator was opened; the number of meals a day you choose; that today's goal was reached, and for a day opened in the calendar whether its goal was reached; the protein density verdict shown for a scanned or searched product (for example "excellent"); whether a scan or a search found something (never the barcode or the text); the evening reminder turned on or off; the period chosen in Trends — never a food name, a barcode, a search text, an amount, your weight or your goal in grams), when the App is opened or put in the background, a random identifier created on your phone (replaced after 13 months at most), the App version, your phone model and operating system, language and time zone, the type of network (Wi-Fi or mobile, and the carrier name). PostHog also works out your country from your internet address when the statistics arrive; only the country is kept, not the address, region or city. There is no account, no profile and no screen recording. Purpose: understanding which features and screens help, to improve the App. We may publish anonymous, aggregate statistics computed from these events, for example on our websites: never figures about one person, only totals over groups of people, so they cannot identify anyone. Retention: up to 1 year.
 
 e) Crash reports — on by default, you can turn them off
 As for usage statistics (see d) above), you can turn crash reports off at any time in Settings > What is sent. Unless you turn them off, the App sends anonymous technical data to Sentry (Functional Software, Inc., sentry.io), our crash reporting provider: the error and where it happened, phone model, operating system and App version, the screens used just before the problem (their names only, never their content), how fast the App starts, and when it opens and closes. It never includes your entries, foods, presets or goal. Purpose: finding and fixing bugs. Retention: up to 90 days.
