@@ -1,133 +1,101 @@
-**Last updated:** 02-02-2026
+PRIVACY POLICY — SOLIDLY
 
-## Introduction
+Last updated: December 7, 2026
 
-This Privacy Policy describes how Baby led weaning (“the App”) handles data and clarifies its scope and limitations.
+This privacy policy applies to the mobile app "Solidly" (App Store name "Solidly: Baby Food Tracker", package name com.appkickstarter.babyledweaning; it replaces the former Google Play app "Baby Led Weaning"), called "the App" below.
 
-The App is designed with a **strict privacy-by-design approach** and **does not collect any user data**.
+The App is developed and published by Louis Duboscq, an independent developer (developer name on Google Play: "Louis Duboscq"; website: appkickstarter.com). Louis Duboscq is the data controller for the data described in this policy.
 
----
+Contact: hey@appkickstarter.com
 
-## No Data Collection – Ever
 
-**The App does not collect, process, store, transmit, or share any personal data or usage data.**
+1. SUMMARY
 
-Specifically:
+- Your journal stays on your phone: the dates and times of tastings, the signs you note, your baby's birth date, notes and settings are never sent to us or to anyone else. The only exception is the anonymous usage statistics of section 3 d): they can include which food of the App's built-in food list you logged or opened (its id and category) and the reaction you picked, never a date, a sign, a note or your baby's birth date or age.
+- There is no account, no advertising, no advertising ID and no sale of data.
+- The App only sends data in the cases listed in section 3: purchases (when Premium is offered), the ideas & bugs board or cancellation survey (only what you choose to write), and crash reports and anonymous usage statistics (on by default, you can turn them off at any time).
 
-- No personal information
-- No child data
-- No analytics
-- No tracking
-- No advertising identifiers
-- No crash reporting
-- No cookies
-- No third-party SDKs collecting data
 
-**Zero data is collected. Zero data leaves the device.**
+2. DATA STORED ONLY ON YOUR DEVICE
 
----
+The following data is stored in the App's local database on your phone. It never leaves your device, we cannot access it, and it is not backed up to our servers:
 
-## No Account, No Identification
+- The foods your baby has tasted: food, date and time, how it went (loved, not sure, refused), signs you noticed (for example a rash) and your notes.
+- Your baby's birth date or age, used only to suggest foods for the right age.
+- Your allergen board and anything you edit or add by hand.
+- Your settings and reminders. Reminders (for example to offer an allergen again) are scheduled on your phone; no data is sent.
 
-The App does **not** require account creation.
+The only exception: unless you turn them off, the anonymous usage statistics (section 3 d) say which food of the App's built-in list a tasting was logged for and the reaction picked, never its date or time, a sign or a note.
 
-As a result:
+If you use the Premium report for your paediatrician, the PDF is generated on your phone. It is only saved or shared when you choose to do so, through the app you pick.
 
-- Users are not identifiable
-- No profiles exist
-- No authentication is performed
-- No data can be linked to a person or a child
+Deleting the App deletes all of this data from your phone. The App has no cloud backup in this version.
 
-We do not know who uses the App.
 
----
+3. DATA THAT LEAVES YOUR DEVICE
 
-## Local-Only Storage
+a) Purchases — when Premium is offered
+Subscriptions and purchases are processed by Google Play or the App Store; we never see your payment details. To check your Premium status, the App uses RevenueCat (RevenueCat, Inc.), which receives an anonymous app user ID and your purchase history (product, dates, renewal status). Purpose: unlocking Premium and restoring purchases. No advertising identifier is used.
 
-Any information entered in the App (such as:
+b) Ideas & bugs board — only what you post
+If you post or vote on the Ideas & bugs board, the App sends the text you write, your votes, the App's anonymous random identifier (see f below), the App version, your platform and language, and your email address only if you choose to enter it (it is never shown publicly and only used to reply to you). Requests can be shown to other users of the App. They are stored with Supabase (Supabase, Inc.), and their text may be translated into other languages by an AI service (OpenAI) so other users can read them: a server function of ours, hosted with Supabase, sends only the text of the request to OpenAI, has it translated and keeps the translation on the board. Do not include personal or health information in your posts.
 
-- food exploration logs
-- meal notes
-- preferences
-- educational progress
+c) Cancellation survey — only what you answer
+If you cancel your subscription from inside the App, you can tell us why. The reason you pick, the optional comment you write, the App, your platform, store and language, and the App's anonymous random identifier (see f below) are stored with Supabase to improve the App.
 
-) is stored **exclusively on the user’s device**.
+d) Usage statistics — anonymous, on by default, you can turn them off
+Usage statistics and crash reports are on by default, without a question at launch: you can turn them off at any time in Settings > What is sent. Unless you turn them off, the App sends to PostHog (PostHog Inc., EU cloud, servers in the European Union): the steps you go through (for example the onboarding screens, the Premium screen viewed or closed and the plan chosen, "first food tasted"; a food opened or a tasting logged, with the food's id in the App's built-in food list (for example "avocado"), its category (for example "fruits") and where it was logged from (food list, food page or allergen page); the reaction picked for a tasting (loved, not sure or refused); an allergen page opened (the allergen's id in the App's list); the delay of an allergen reminder; the period of a shared report; the reminder offer and your answer; cards to our other apps shown, opened or closed — never a date or time, a sign you noticed (such as a rash), a note, a food you typed yourself, your baby's name, birth date or age, or anything else about your baby), when the App is opened or put in the background, a random identifier created on your phone (replaced after 13 months at most), the App version, your phone model and operating system, language and time zone, and the type of network (Wi-Fi or mobile, and the carrier name). PostHog also works out your country from your internet address when the statistics arrive; only the country is kept, not the address, region or city. There is no account, no profile and no screen recording, and this data is not linked to your name or email. Purpose: understanding which features and screens help, to improve the App. Retention: up to 1 year.
 
-- Data is never uploaded
-- Data is never synchronized
-- Data is never backed up to our servers
+We do not use any advertising SDK, we do not track you across apps or websites, and we do not sell or share personal data with data brokers or advertisers.
 
-Deleting the App permanently deletes all data stored by the App.
+e) Crash reports — on by default, you can turn them off
+As for usage statistics (see d above), you can turn crash reports off at any time in Settings > What is sent. Unless you turn them off, the App sends anonymous technical data to Sentry (Functional Software, Inc., sentry.io), our crash reporting provider: the error and where it happened, phone model, operating system and App version, the screens used just before the problem (their names only, never their content), how fast the App starts, when it opens and closes, the App's anonymous random identifier (see f below) and whether you have Premium. It never includes the foods tasted, reactions, notes, your baby's birth date or anything else about your baby. Purpose: finding and fixing bugs. Retention: up to 90 days.
 
----
+f) The App's anonymous identifier
+When you first open the App, it creates a random identifier (a UUID) for this App only. It is not your name, your email, your phone's advertising ID or any identifier shared with other apps. Your phone's secure storage (iOS Keychain, Android Block Store) can keep it so that it survives a reinstall. The App sends it to Sentry (crash reports), RevenueCat (purchases) and Supabase (ideas & bugs board, cancellation survey), as described above; it is never sent to PostHog. Purpose: recognising the same installation across these services to fix bugs, restore purchases and answer you.
 
-## Data Access, Deletion & Legal Requests
 
-Because the App **does not collect or store any data externally**:
+4. DEVICE PERMISSIONS
 
-- We cannot access your data
-- We cannot retrieve, export, or delete data on request
-- We cannot respond to GDPR / CCPA data access or deletion requests, as we do not possess any data
+- Notifications: for the reminders you turn on. Reminders are scheduled on your phone; no data is sent.
+- Internet: only for the cases in section 3.
+The App does not ask for your location, contacts, microphone, camera or photos.
 
-All data control remains solely with the user via their own device.
 
----
+5. LEGAL BASES (GDPR)
 
-## Children’s Privacy
+- Data stored on your device (foods tasted, reactions, notes, birth date): not processed by us.
+- Purchases: performance of the contract (your subscription).
+- Ideas & bugs board, cancellation survey: your consent when you choose to send them, and our legitimate interest in improving the App.
+- Crash reports: our legitimate interest in finding and fixing bugs (Article 6(1)(f) GDPR). You can object at any time by turning them off in the App.
+- Usage statistics: anonymous measurement of how the App is used, limited to what is needed to improve it, which the French data protection authority allows without prior consent (CNIL guidelines on audience measurement: anonymous statistics for this App only, no profile, identifier replaced after 13 months at most, kept up to 1 year); legal basis: our legitimate interest in improving the App (Article 6(1)(f) GDPR). You can object at any time by turning them off in the App.
 
-The App may be used by parents or caregivers for educational purposes related to infant feeding.
+Data sent to our providers may be processed outside the European Union (in particular in the United States), under the safeguards those providers offer (such as Standard Contractual Clauses).
 
-- The App does **not** collect data from children
-- The App does **not** request information identifying a child
-- The App does **not** transmit any information off the device
 
-As no data collection occurs, no children’s personal data is processed.
+6. RETENTION AND YOUR RIGHTS
 
----
+Data on your device stays there until you delete it or the App. Crash reports are kept up to 90 days, usage statistics up to 1 year. Board posts and survey answers are kept as long as the board or the App exists, unless you ask us to delete them.
 
-## ⚠️ Medical & Safety Disclaimer (Very Important)
+You can ask to access, correct or delete the data described in section 3 (for example your board posts or the email you gave), or object to its processing, by writing to hey@appkickstarter.com. As we have no account and only anonymous identifiers, tell us the text of your post or the email you used so we can find it. You can also complain to your data protection authority (in France: the CNIL).
 
-**Baby led weaning app is NOT a medical device or medical application.**
 
-- The App is for **informational and educational purposes only**
-- It does **not** provide medical advice, diagnosis, or treatment
-- It does **not** guarantee safety outcomes
-- It does **not** assess choking risks
-- It does **not** replace professional medical, nutritional, or pediatric advice
+7. CHILDREN
 
-Baby-Led Weaning involves **real risks**, including choking and allergic reactions.
+The App is used by parents. It is not directed to children and we do not knowingly collect data from children. The App asks for your baby's birth date or age only to suggest foods, and keeps it on your phone.
 
-You are solely responsible for:
 
-- Supervising your child at all times
-- Ensuring foods are prepared safely and appropriately
-- Following guidance from qualified healthcare professionals
+8. NOT A MEDICAL APP
 
-Always consult a pediatrician, qualified healthcare provider, or certified nutrition professional before introducing solid foods to an infant.
+The App is a personal log of the foods your baby tries, with general information on how to serve them. It is not a medical device and it does not give medical advice, allergy diagnoses or feeding plans. Always stay with your baby while they eat, and follow the guidance of your healthcare professional.
 
-Use of the App is **entirely at your own risk**.
 
----
+9. CHANGES TO THIS POLICY
 
-## Limitation of Liability
+We may update this policy, for example when the App starts sending something new (such as sharing the journal with your partner, planned for a later version). The date at the top shows the latest version, and important changes are announced in the App.
 
-To the maximum extent permitted by law:
 
-- The App’s creators assume **no responsibility or liability** for injuries, health issues, or adverse outcomes
-- The App provides **no guarantees** regarding suitability, safety, or outcomes
+10. CONTACT
 
----
-
-## Changes to This Policy
-
-This Privacy Policy may be updated from time to time.
-
-Any changes will be reflected in the App or its store listing.
-
----
-
-## Contact
-
-If you have questions regarding this Privacy Policy:
-
-**Email:** hey@appkickstarter.com
+Louis Duboscq — Solidly
+Email: hey@appkickstarter.com
