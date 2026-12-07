@@ -1,6 +1,6 @@
 PRIVACY POLICY — LATCHFUL
 
-Last updated: November 8, 2026
+Last updated: December 7, 2026
 
 This privacy policy applies to the mobile app "Latchful" (Google Play and App Store name "Latchful: Breastfeeding Timer", package name com.appkickstarter.latchful), called "the App" below.
 
@@ -11,7 +11,7 @@ Contact: hey@appkickstarter.com
 
 1. SUMMARY
 
-- Your feeds stay on your phone: breastfeeding sessions (side, start, end, duration), bottles (time, amount), notes and settings are never sent to us or to anyone else.
+- Your feeds stay on your phone: the start and end times of breastfeeding sessions, bottles (time, amount), the text of your notes and your settings are never sent to us or to anyone else. The only exception is the anonymous usage statistics of section 3 d): when you save a feed they include its length in minutes and the side or sides used, never a time of day, an amount, a note's text or a name.
 - There is no account, no advertising, no advertising ID and no sale of data.
 - The App only sends data in the cases listed in section 3: purchases (when Premium is offered), the ideas & bugs board or cancellation survey (only what you choose to write), and crash reports and anonymous usage statistics (on by default, you can turn them off at any time).
 
@@ -24,6 +24,8 @@ The following data is stored in the App's local database on your phone. It never
 - Your bottles: time and amount.
 - Your history, and anything you edit or add by hand (for example a feed you add afterwards).
 - Your settings and reminders.
+
+The only exception: unless you turn them off, the anonymous usage statistics (section 3 d) include, for each feed you save, its length in minutes and the side or sides used, never its time of day, an amount or a note's text.
 
 If you use Premium export, the file is generated on your phone. It is only saved or shared when you choose to do so, through the app you pick.
 
@@ -42,7 +44,7 @@ c) Cancellation survey — only what you answer
 If you cancel your subscription from inside the App, you can tell us why. The reason you pick, the optional comment you write, the App, your platform, store and language, and the App's anonymous random identifier (see f below) are stored with Supabase to improve the App.
 
 d) Usage statistics — anonymous, on by default, you can turn them off
-Usage statistics and crash reports are on by default, without a question at launch: you can turn them off at any time in Settings > What is sent. Unless you turn them off, the App sends to PostHog (PostHog Inc., EU cloud, servers in the European Union): the steps you go through (for example the onboarding screens, the Premium screen viewed or closed and the plan chosen, "first feed recorded", the ad campaign of the install on Android as described above — never a time, a duration, an amount or anything about your baby), when the App is opened or put in the background, a random identifier created on your phone (replaced after 13 months at most), the App version, your phone model and operating system, language and time zone, and the type of network (Wi-Fi or mobile, and the carrier name). PostHog also works out your country from your internet address when the statistics arrive; only the country is kept, not the address, region or city. There is no account, no profile and no screen recording, and this data is not linked to your name or email. Purpose: understanding which features and screens help, to improve the App. Retention: up to 1 year.
+Usage statistics and crash reports are on by default, without a question at launch: you can turn them off at any time in Settings > What is sent. Unless you turn them off, the App sends to PostHog (PostHog Inc., EU cloud, servers in the European Union): the steps you go through (for example the onboarding screens, the Premium screen viewed or closed and the plan chosen, "first feed recorded", a feed started (left or right side), paused, switched or saved with its length in whole minutes and the number of sides (1 or 2), a bottle saved (pumped milk or formula, never the amount), a tag picked from the App's fixed list (for example "sleepy") or that a note was added (never its text), the reminder interval chosen, the number of babies, the volume unit, the period of Trends or of an exported report and how many feeds it contains, the ad campaign of the install on Android as described above — never a time of day, a date, an amount, a note's text, a name or anything that identifies your baby), when the App is opened or put in the background, a random identifier created on your phone (replaced after 13 months at most), the App version, your phone model and operating system, language and time zone, and the type of network (Wi-Fi or mobile, and the carrier name). PostHog also works out your country from your internet address when the statistics arrive; only the country is kept, not the address, region or city. There is no account, no profile and no screen recording, and this data is not linked to your name or email. Purpose: understanding which features and screens help, to improve the App. Retention: up to 1 year.
 
 We do not use any advertising SDK, we do not track you across apps or websites, and we do not sell or share personal data with data brokers or advertisers.
 

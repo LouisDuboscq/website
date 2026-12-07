@@ -1,6 +1,6 @@
 PRIVACY POLICY — MACRO TRACKER
 
-Last updated: November 13, 2026
+Last updated: December 7, 2026
 
 This privacy policy applies to the mobile app "Macro Tracker" (Google Play and App Store name "Macro Tracker: Macro Counter", package name com.appkickstarter.macrotracker), called "the App" below.
 
@@ -25,6 +25,8 @@ The following data is stored in the App's local database on your phone. It never
 - Your weigh-ins and the weight trend.
 - Your settings and reminders (scheduled on your phone; nothing is sent).
 
+The only exception: unless you turn them off, the anonymous usage statistics (section 3 e) include your goal (lose, maintain or gain), your pace and the size of a change to your daily calorie target when you accept a check-in, never your age, height, weight, foods or notes.
+
 Camera: when you scan a barcode, the camera image is read on your phone and is never sent or stored; only the barcode number is used (see section 3 a).
 
 Apple Health (iPhone) and Health Connect (Android), read only: if you turn on "Import my weight" in Settings, the App reads your weigh-ins from Apple Health or Health Connect so your trend stays up to date. They are kept on your phone, never sent to us or to anyone else, never used for advertising, and the App never writes to Apple Health or Health Connect.
@@ -47,7 +49,7 @@ d) Cancellation survey — only what you answer
 If you cancel your subscription from inside the App, you can tell us why. The reason you pick, the optional comment you write, the App, your platform, store and language are stored with Supabase to improve the App.
 
 e) Usage statistics — anonymous, on by default, you can turn them off
-Usage statistics and crash reports are on by default: you can turn them off at any time in Settings > What is sent. Unless you turn them off, the App sends to PostHog (PostHog Inc., EU cloud, servers in the European Union): the steps you go through (for example the Premium screen viewed or closed and the plan chosen, "food logged"; never the food, a calorie value, a weight or a note), when the App is opened or put in the background, a random identifier created on your phone, the App version, your phone model and operating system, language and time zone, and the type of network. PostHog also works out your country from your internet address when the statistics arrive; only the country is kept, not the address, region or city. There is no account, no profile and no screen recording. Purpose: understanding which features and screens help, to improve the App. Retention: up to 1 year.
+Usage statistics and crash reports are on by default: you can turn them off at any time in Settings > What is sent. Unless you turn them off, the App sends to PostHog (PostHog Inc., EU cloud, servers in the European Union): the steps you go through (for example the Premium screen viewed or closed and the plan chosen, "food logged"; your goal (lose, maintain or gain) and pace (for example "steady") when you finish onboarding or change your plan; when you accept a weekly check-in, the size of the change to your daily calorie target (for example "-150"); whether calories were computed for you in a quick add or your own food; counts such as the number of weigh-ins imported from Apple Health or Health Connect or of ingredients in a recipe; never a food, a weight value, your age or height, or a note), when the App is opened or put in the background, a random identifier created on your phone, the App version, your phone model and operating system, language and time zone, and the type of network. PostHog also works out your country from your internet address when the statistics arrive; only the country is kept, not the address, region or city. There is no account, no profile and no screen recording. Purpose: understanding which features and screens help, to improve the App. Retention: up to 1 year.
 
 f) Crash reports — on by default, you can turn them off
 Unless you turn them off (Settings > What is sent), the App sends technical data to Sentry (Functional Software, Inc., sentry.io), our crash reporting provider: the error and where it happened, phone model, operating system and App version, the screens used just before the problem (their names only, never their content), how fast the App starts, and a random identifier created on your phone. It never includes your diary, foods, weight or profile. Purpose: finding and fixing bugs. Retention: up to 90 days.
