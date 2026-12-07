@@ -1,6 +1,6 @@
 PRIVACY POLICY — SETTLE
 
-Last updated: November 12, 2026
+Last updated: December 7, 2026
 
 This privacy policy applies to the mobile app "Settle" (Google Play and App Store name "Settle: Acid Reflux Tracker", package name com.appkickstarter.settle), called "the App" below.
 
@@ -11,7 +11,7 @@ Contact: hey@appkickstarter.com
 
 1. SUMMARY
 
-- Your health logs stay on your phone: dinners and meals, symptoms, how your nights and mornings went, notes and settings are never sent to us or to anyone else.
+- Your health logs stay on your phone: dinners and meals, symptoms, how your nights and mornings went, notes and settings are never sent to us or to anyone else. The only exception is the anonymous usage statistics of section 3 d): they include how many wake-up symptoms you picked during onboarding (a count, never which ones) and the kind of each meal logged (dinner, snack or other), never a time, a food, a symptom or how a night went.
 - There is no account, no advertising, no advertising ID and no sale of data.
 - The App only sends data in the cases listed in section 3: purchases (when Premium is offered), the ideas & bugs board or cancellation survey (only what you choose to write), crash reports and anonymous usage statistics (on by default, you can turn them off at any time), and, when you allow notifications, what we need to send you notifications about your subscription (section 3 g).
 - The App does not connect to Apple Health or Health Connect and does not read any health data from other apps.
@@ -26,6 +26,8 @@ The following data is stored in the App's local database on your phone. It never
 - The symptoms you choose during onboarding.
 - Your history, the insights the App computes from it on your phone, and anything you edit or add by hand.
 - Your settings and reminders.
+
+The only exception is the anonymous usage statistics of section 3 d): they include how many wake-up symptoms you picked during onboarding (a count, never which ones) and the kind of each meal logged (dinner, snack or other), never a time, a food, a symptom or how a night went.
 
 If you use the Premium report or export, the file is generated on your phone. It is only saved or shared when you choose to do so, through the app you pick.
 
@@ -44,7 +46,7 @@ c) Cancellation survey — only what you answer
 If you cancel your subscription from inside the App, you can tell us why. The reason you pick, the optional comment you write, the App, your platform, store and language, and the App's anonymous random identifier (see f below) are stored with Supabase to improve the App.
 
 d) Usage statistics — anonymous, on by default, you can turn them off
-Usage statistics and crash reports are on by default, without a question at launch: you can turn them off at any time in Settings > What is sent. Unless you turn them off, the App sends to PostHog (PostHog Inc., EU cloud, servers in the European Union): the steps you go through (for example the onboarding screens, the Premium screen viewed or closed and the plan chosen, "first dinner logged" — never a time, a meal, a symptom or anything about your health), when the App is opened or put in the background, a random identifier created on your phone (replaced after 13 months at most), the App version, your phone model and operating system, language and time zone, and the type of network (Wi-Fi or mobile, and the carrier name). PostHog also works out your country from your internet address when the statistics arrive; only the country is kept, not the address, region or city. There is no account, no profile and no screen recording, and this data is not linked to your name or email. Purpose: understanding which features and screens help, to improve the App. Retention: up to 1 year.
+Usage statistics and crash reports are on by default, without a question at launch: you can turn them off at any time in Settings > What is sent. Unless you turn them off, the App sends to PostHog (PostHog Inc., EU cloud, servers in the European Union): the steps you go through (for example the onboarding screens, the Premium screen viewed or closed and the plan chosen, "first dinner logged"; the kind of each meal logged (dinner, snack or other) and whether it is your first, never what you ate or its size; during onboarding, how many wake-up symptoms you picked (a count only, never which ones) and that you set a bedtime (never the time); that a habit was ticked or unticked (never which one); that a morning check-in or a remedy was saved (never its content); that the App suggested talking to a doctor (never why) or that you dismissed it; tonight's forecast shown (never what it says); whether Insights showed your own numbers or the sample; an experiment started, finished or stopped with the number of nights followed (never which change or its result); the period of a shared doctor report in days; a breathing session started or finished; trophies unlocked; the steps of "Your first steps" and the "To discover" cards; the time since you first opened the App when you finish onboarding and log your first dinner — never a time of day, a food, which symptoms you have, how your nights went or a score), when the App is opened or put in the background, a random identifier created on your phone (replaced after 13 months at most), the App version, your phone model and operating system, language and time zone, and the type of network (Wi-Fi or mobile, and the carrier name). PostHog also works out your country from your internet address when the statistics arrive; only the country is kept, not the address, region or city. There is no account, no profile and no screen recording, and this data is not linked to your name or email. Purpose: understanding which features and screens help, to improve the App. We may publish anonymous, aggregate statistics computed from these events, for example on our websites: never figures about one person, only totals over groups of people, so they cannot identify anyone. Retention: up to 1 year.
 
 We do not use any advertising SDK, we do not track you across apps or websites, and we do not sell or share personal data with data brokers or advertisers.
 
