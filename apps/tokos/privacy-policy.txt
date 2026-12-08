@@ -1,0 +1,94 @@
+PRIVACY POLICY — TOKOS
+
+Last updated: December 8, 2026
+
+This privacy policy applies to the mobile app "Tokos" (Google Play and App Store name "Tokos: Contraction Timer", package name com.louisduboscq.tokos), called "the App" below.
+
+The App is developed and published by Louis Duboscq, an independent developer (developer name on Google Play: "Louis Duboscq"; website: appkickstarter.com). Louis Duboscq is the data controller for the data described in this policy.
+
+Contact: hey@appkickstarter.com
+
+
+1. SUMMARY
+
+- Your contractions stay on your phone: the start and end times, durations and intervals of your contractions, and your settings are stored only on your device. They are never sent to us or to anyone else, not even in the anonymous usage statistics.
+- There is no account, no advertising, no advertising ID and no sale of data. The App will never show ads.
+- The App only sends data in the cases listed in section 3: purchases (when Premium is offered), the ideas & bugs board (only what you choose to write), and crash reports and anonymous usage statistics (on by default, you can turn them off at any time).
+
+
+2. DATA STORED ONLY ON YOUR DEVICE
+
+The following data is stored in the App's local database on your phone. It never leaves your device, we cannot access it, and it is not backed up to our servers:
+
+- Your contractions: start time, end time, duration and the interval between contractions, and anything derived from them on screen.
+- Your history, and anything you edit or add by hand.
+- Your settings.
+
+This is health-related data. The App does not read data from Apple Health or Health Connect, and it does not share your contractions with anyone.
+
+Deleting the App deletes all of this data from your phone. The App has no cloud backup in this version.
+
+
+3. DATA THAT LEAVES YOUR DEVICE
+
+a) Purchases — when Premium is offered
+A Premium in-app purchase is planned for a later version; the App does not sell anything yet. Once it does, purchases are processed by Google Play or the App Store; we never see your payment details. To check your Premium status, the App will use RevenueCat (RevenueCat, Inc.), which receives an anonymous app user ID and your purchase history (product, dates, renewal status). Purpose: unlocking Premium and restoring purchases. No advertising identifier is used and nothing is used to track you across other companies' apps or websites.
+
+b) Ideas & bugs board — only what you post
+If you post or vote on the Ideas & bugs board, the App sends the text you write, your votes, the App's anonymous random identifier (see e below), the App version, your platform and language, and your email address only if you choose to enter it (it is never shown publicly and only used to reply to you). Requests can be shown to other users of the App. They are stored with Supabase (Supabase, Inc.), and their text may be translated into other languages by an AI service (OpenAI) so other users can read them: a server function of ours, hosted with Supabase, sends only the text of the request to OpenAI, has it translated and keeps the translation on the board. Do not include personal or health information in your posts.
+
+c) Usage statistics — anonymous, on by default, you can turn them off
+Usage statistics and crash reports are on by default, without a question at launch: you can turn them off at any time in Settings > What is sent. Unless you turn them off, the App sends to PostHog (PostHog Inc., EU cloud, servers in the European Union): the steps you go through (for example the onboarding screens and the tabs you open), that you reached the first use of the App and how many seconds after the first launch, which of our other apps you looked at or opened from Settings, when the App is opened or put in the background, a random identifier created on your phone (replaced after 13 months at most), the App version, your phone model and operating system, language and time zone, and the type of network (Wi-Fi or mobile, and the carrier name). It never includes your contractions, their times, durations or intervals. PostHog also works out your country from your internet address when the statistics arrive; only the country is kept, not the address, region or city. There is no account, no profile and no screen recording, and this data is not linked to your name or email. Purpose: understanding which features and screens help, to improve the App. Retention: up to 1 year.
+
+We do not use any advertising SDK, we do not track you across apps or websites, and we do not sell or share personal data with data brokers or advertisers.
+
+d) Crash reports — on by default, you can turn them off
+As for usage statistics (see c above), you can turn crash reports off at any time in Settings > What is sent. Unless you turn them off, the App sends anonymous technical data to Sentry (Functional Software, Inc., sentry.io), our crash reporting provider: the error and where it happened, phone model, operating system and App version, the screens used just before the problem (their names only, never their content), how fast the App starts, when it opens and closes, and the App's anonymous random identifier (see e below). It never includes your contractions, their times or anything about your pregnancy. Purpose: finding and fixing bugs. Retention: up to 90 days.
+
+e) The App's anonymous identifier
+When you first open the App, it creates a random identifier (a UUID) for this App only. It is not your name, your email, your phone's advertising ID or any identifier shared with other apps. Your phone's secure storage (iOS Keychain, Android Block Store) can keep it so that it survives a reinstall. The App sends it to Sentry (crash reports), RevenueCat (purchases, once offered) and Supabase (ideas & bugs board), as described above; it is never sent to PostHog. Purpose: recognising the same installation across these services to fix bugs, restore purchases and answer you.
+
+
+4. DEVICE PERMISSIONS
+
+- Internet: only for the cases in section 3.
+The App does not ask for your location, contacts, microphone, camera, photos or health data.
+
+
+5. LEGAL BASES (GDPR)
+
+- Data stored on your device (contractions): not processed by us.
+- Purchases: performance of the contract (your purchase).
+- Ideas & bugs board: your consent when you choose to send a post, and our legitimate interest in improving the App.
+- Crash reports: our legitimate interest in finding and fixing bugs (Article 6(1)(f) GDPR). You can object at any time by turning them off in the App.
+- Usage statistics: anonymous measurement of how the App is used, limited to what is needed to improve it, which the French data protection authority allows without prior consent (CNIL guidelines on audience measurement: anonymous statistics for this App only, no profile, identifier replaced after 13 months at most, kept up to 1 year); legal basis: our legitimate interest in improving the App (Article 6(1)(f) GDPR). You can object at any time by turning them off in the App.
+
+Data sent to our providers may be processed outside the European Union (in particular in the United States), under the safeguards those providers offer (such as Standard Contractual Clauses).
+
+
+6. RETENTION AND YOUR RIGHTS
+
+Data on your device stays there until you delete it or the App. Crash reports are kept up to 90 days, usage statistics up to 1 year. Board posts are kept as long as the board or the App exists, unless you ask us to delete them.
+
+You can ask to access, correct or delete the data described in section 3 (for example your board posts or the email you gave), or object to its processing, by writing to hey@appkickstarter.com. As we have no account and only anonymous identifiers, tell us the text of your post or the email you used so we can find it. You can also complain to your data protection authority (in France: the CNIL).
+
+
+7. CHILDREN
+
+The App is used by expectant parents. It is not directed to children and we do not knowingly collect data from children.
+
+
+8. NOT A MEDICAL APP
+
+The App is a personal contraction log and timer. It is not a medical device and it does not give medical advice, diagnoses or any indication of when to go to hospital. Always follow the guidance of your midwife, doctor or healthcare professional, and contact them or emergency services if you have any concern.
+
+
+9. CHANGES TO THIS POLICY
+
+We may update this policy, for example when the App starts sending something new (such as when Premium is offered). The date at the top shows the latest version, and important changes are announced in the App.
+
+
+10. CONTACT
+
+Louis Duboscq — Tokos
+Email: hey@appkickstarter.com
