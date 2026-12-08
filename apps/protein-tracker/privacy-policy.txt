@@ -2,7 +2,7 @@ PRIVACY POLICY — SIMPLE PROTEIN TRACKER
 
 Last updated: December 7, 2026
 
-This privacy policy applies to the Android and iPhone (iOS) app "Simple Protein Tracker", called "the App" below. On Android: Google Play listing "Simple Protein Tracker", French listing "Suivi Simple des Protéines", package name com.appkickstarter.proteintracker. On iPhone (iOS): App Store listing "Simple Protein Tracker: Log", bundle ID com.appkickstarter.proteintracker.
+This privacy policy applies to the Android and iPhone (iOS) app "Proplate", called "the App" below. On Android: Google Play listing "Proplate: Protein Goal Tracker", French listing "Proplate: Compteur Protéines", package name com.appkickstarter.proteintracker. On iPhone (iOS): App Store listing "Proplate: Protein Goal Tracker", bundle ID com.appkickstarter.proteintracker.
 
 The App is developed and published by Louis Duboscq, an independent developer (developer name on Google Play and the App Store: "Louis Duboscq"; website: appkickstarter.com). Louis Duboscq is the data controller for the data described in this policy.
 
@@ -106,5 +106,5 @@ We may update this policy, for example when the App starts sending something new
 
 10. CONTACT
 
-Louis Duboscq — Simple Protein Tracker
+Louis Duboscq — Proplate
 Email: hey@appkickstarter.com
