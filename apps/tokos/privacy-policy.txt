@@ -14,7 +14,7 @@ Contact: hey@appkickstarter.com
 - Your contractions stay on your phone: the start and end times, durations and intervals of your contractions, the maternity hospital you save, your hospital bag list, your birth plan and your settings are stored only on your device. They are never sent to us or to anyone else, not even in the anonymous usage statistics.
 - There is no account, no advertising, no advertising ID and no sale of data. The App will never show ads.
 - The reports and plans you create (labor report, birth plan, bag list) are made on your phone. They leave it only when you tap Share and choose where they go.
-- The App only sends data in the cases listed in section 3: purchases (when Premium is offered), the ideas & bugs board and the short survey when you cancel a subscription (only what you choose to write), and crash reports and anonymous usage statistics (on by default, you can turn them off at any time).
+- The App only sends data in the cases listed in section 3: purchases (Premium), the ideas & bugs board and the short survey when you cancel a subscription (only what you choose to write), and crash reports and anonymous usage statistics (on by default, you can turn them off at any time).
 
 
 2. DATA STORED ONLY ON YOUR DEVICE
@@ -39,8 +39,8 @@ Deleting the App deletes all of this data from your phone. The App has no cloud 
 
 3. DATA THAT LEAVES YOUR DEVICE
 
-a) Purchases — when Premium is offered
-A Premium in-app purchase (hospital bag, birth plan and labor report PDF; lifetime or yearly, the yearly plan with a 7-day free trial) is planned; the App does not sell anything yet. Once it does, purchases are processed by Google Play or the App Store; we never see your payment details. To check your Premium status, the App will use RevenueCat (RevenueCat, Inc.), which receives an anonymous app user ID and your purchase history (product, dates, renewal status). Purpose: unlocking Premium and restoring purchases. No advertising identifier is used and nothing is used to track you across other companies' apps or websites.
+a) Purchases — Premium
+Premium (hospital bag, birth plan and labor report PDF) is sold in the App as a lifetime purchase or a yearly subscription with a 7-day free trial. Purchases are processed by Google Play or the App Store; we never see your payment details. Subscriptions are managed through RevenueCat, which the App uses to check your Premium status (RevenueCat, Inc.), which receives an anonymous app user ID and your purchase history (product, dates, renewal status). Purpose: unlocking Premium and restoring purchases. No advertising identifier is used and nothing is used to track you across other companies' apps or websites.
 
 b) Ideas & bugs board — only what you post
 If you post or vote on the Ideas & bugs board, the App sends the text you write, your votes, the App's anonymous random identifier (see e below), the App version, your platform and language, and your email address only if you choose to enter it (it is never shown publicly and only used to reply to you). Requests can be shown to other users of the App. They are stored with Supabase (Supabase, Inc.), and their text may be translated into other languages by an AI service (OpenAI) so other users can read them: a server function of ours, hosted with Supabase, sends only the text of the request to OpenAI, has it translated and keeps the translation on the board. Do not include personal or health information in your posts.
@@ -56,7 +56,7 @@ d) Crash reports — on by default, you can turn them off
 As for usage statistics (see c above), you can turn crash reports off at any time in Settings > What is sent. Unless you turn them off, the App sends anonymous technical data to Sentry (Functional Software, Inc., sentry.io), our crash reporting provider: the error and where it happened, phone model, operating system and App version, the screens used just before the problem (their names only, never their content), how fast the App starts, when it opens and closes, and the App's anonymous random identifier (see e below). It never includes your contractions, their times, your hospital, your bag list, your birth plan or anything about your pregnancy. Purpose: finding and fixing bugs. Retention: up to 90 days.
 
 e) The App's anonymous identifier
-When you first open the App, it creates a random identifier (a UUID) for this App only. It is not your name, your email, your phone's advertising ID or any identifier shared with other apps. Your phone's secure storage (iOS Keychain, Android Block Store) can keep it so that it survives a reinstall. The App sends it to Sentry (crash reports), RevenueCat (purchases, once offered) and Supabase (ideas & bugs board, cancellation survey), as described above; it is never sent to PostHog. Purpose: recognising the same installation across these services to fix bugs, restore purchases and answer you.
+When you first open the App, it creates a random identifier (a UUID) for this App only. It is not your name, your email, your phone's advertising ID or any identifier shared with other apps. Your phone's secure storage (iOS Keychain, Android Block Store) can keep it so that it survives a reinstall. The App sends it to Sentry (crash reports), RevenueCat (purchases) and Supabase (ideas & bugs board, cancellation survey), as described above; it is never sent to PostHog. Purpose: recognising the same installation across these services to fix bugs, restore purchases and answer you.
 
 
 4. DEVICE PERMISSIONS
@@ -96,7 +96,7 @@ The App is a personal contraction log and timer. It is not a medical device and 
 
 9. CHANGES TO THIS POLICY
 
-We may update this policy, for example when the App starts sending something new (such as when Premium is offered). The date at the top shows the latest version, and important changes are announced in the App.
+We may update this policy, for example when the App starts sending something new (such as a new Premium feature). The date at the top shows the latest version, and important changes are announced in the App.
 
 
 10. CONTACT
