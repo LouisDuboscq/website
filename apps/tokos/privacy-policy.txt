@@ -91,7 +91,7 @@ The App is used by expectant parents. It is not directed to children and we do n
 
 8. NOT A MEDICAL APP
 
-The App is a personal contraction log and timer. It is not a medical device and it does not give medical advice, diagnoses or any indication of when to go to hospital. Always follow the guidance of your midwife, doctor or healthcare professional, and contact them or emergency services if you have any concern. The hospital, bag list, birth plan and report features only store and format what you enter; the App does not advise on what to pack, what to wish for or when to go to hospital, and no emergency number is stored in the App.
+The App is a personal contraction log and timer. It is not a medical device and it does not give medical advice, diagnoses or any indication of when to go to hospital. Always follow the guidance of your midwife, doctor or healthcare professional, and contact them or emergency services if you have any concern. The hospital, bag list, birth plan and report features only store and format what you enter; the App does not advise on what to pack, what to wish for or when to go to hospital, and the App itself contains no emergency number (only the one you save yourself).
 
 
 9. CHANGES TO THIS POLICY
